@@ -1,0 +1,5 @@
+{
+  "name": "DocTab",
+  "description": "Intelligent document scanner that converts PDFs and images into formatted Excel spreadsheets using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
